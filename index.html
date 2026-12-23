@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SystGrid register</title>
+<meta name="description" content="A clickable prototype of SystGrid Solutions' internal client register: one place listing every client, what each has running, what they pay and until when, checked against Zoho Books. Choose one of five people and the tool shows only their screens, with a guided walkthrough. Seventeen screens across Win, Start, Serve, Bill and End, with approval gates, state badges, light and dark modes and a phone view. All data is invented; a design prototype, not a live system.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <div class="topbar">
+    <div class="lockup">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <g fill="currentColor" color="var(--navy-2)">
+          <circle cx="8"  cy="10" r="2.4"/><circle cx="8"  cy="20" r="2.4"/><circle cx="8"  cy="30" r="2.4"/>
+          <circle cx="20" cy="6"  r="2.4"/><circle cx="20" cy="34" r="2.4"/>
+          <circle cx="32" cy="10" r="2.4"/>
+        </g>
+        <g fill="var(--teal)">
+          <circle cx="20" cy="20" r="4.2"/><circle cx="32" cy="20" r="2.4"/><circle cx="32" cy="30" r="2.4"/>
+          <circle cx="14" cy="14" r="1.6"/><circle cx="26" cy="26" r="1.6"/>
+        </g>
+        <g stroke="var(--teal)" stroke-width="1.1" opacity=".45">
+          <path d="M8 20h12M20 20h12M20 6v14M20 20v14" fill="none"/>
+        </g>
+      </svg>
+      <div class="wm"><b>Syst<i>Grid</i></b><span>REGISTER</span></div>
+    </div>
+    <div class="tools">
+      <div class="person">
+        <div class="av" id="whoAv">P</div>
+        <div>
+          <div class="nm" id="whoName">Pushkal</div>
+          <div class="sc" id="whoSees">Sees every screen</div>
+        </div>
+        <button class="btn small" id="switchBtn" style="background:rgba(255,255,255,.14);border-color:transparent;color:#fff">Change</button>
+      </div>
+      <button class="btn small" id="tourBtn">Walk me through it</button>
+      <button class="btn small" id="phoneBtn" aria-pressed="false">Phone</button>
+      <button class="btn icobtn" id="themeBtn" aria-label="Switch between light and dark">◐</button>
+    </div>
+  </div>
+
+  <div class="split">
+    <nav class="rail" id="rail" aria-label="Screens"></nav>
+    <main class="work" id="work">
+      <div class="band" id="band"><div class="wrap" id="bandIn"></div></div>
+      <div class="wrap" id="wrap"></div>
+    </main>
+  </div>
+</div>
+
+<div id="overlay"></div>
+<script src="app.js"></script>
+</body>
+</html>
